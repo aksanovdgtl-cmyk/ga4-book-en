@@ -9,6 +9,7 @@ authors:
     website: "https://aksanov.digital"
 version: "1.0"
 date-released: 2026-12-29
+doi: 10.5281/zenodo.25746374
 url: "https://aksanov.digital/en/books/ga4"
 repository-code: "https://github.com/aksanovdgtl-cmyk/ga4-book-en"
 keywords:
@@ -25,6 +26,7 @@ preferred-citation:
     - family-names: Aksanov
       given-names: Marat
       orcid: "https://orcid.org/0009-0005-1869-2548"
+  doi: 10.5281/zenodo.25746374
   year: 2026
   edition: "1.0"
   languages:

@@ -1,5 +1,7 @@
 # Google Analytics 4: The Complete Setup Guide for 2027 (Free Edition)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25746374.svg)](https://doi.org/10.5281/zenodo.25746374)
+
 ![Cover of Google Analytics 4: The Complete Setup Guide for 2027, free edition](cover.png)
 
 How to collect data you can trust in Google Analytics 4 and find the cause when the numbers don't match. The free edition is 64 pages: 24 chapters, each with its main idea and one finished action, plus a glossary. No registration, no form.
@@ -10,6 +12,7 @@ Author: [Marat Aksanov](https://aksanov.digital/en/about) ([ORCID 0009-0005-1869
 
 - Book page: [aksanov.digital/en/books/ga4](https://aksanov.digital/en/books/ga4)
 - Files: [latest release](https://github.com/aksanovdgtl-cmyk/ga4-book-en/releases/latest) (PDF and EPUB)
+- Zenodo: [doi.org/10.5281/zenodo.25746374](https://doi.org/10.5281/zenodo.25746374) (PDF)
 
 ## Free and full editions
 
@@ -59,7 +62,7 @@ You may share this free edition unchanged and in full. To quote it, link to [aks
 
 ## How to cite
 
-Aksanov, M. (2026). *Google Analytics 4: The Complete Setup Guide for 2027* (Free edition, version 1.0). https://aksanov.digital/en/books/ga4
+Aksanov, M. (2026). *Google Analytics 4: The Complete Setup Guide for 2027* (Free edition, version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25746374
 
 ## Corrections
 
