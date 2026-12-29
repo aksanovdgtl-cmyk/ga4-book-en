@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you cite this book, please use the preferred citation below."
+title: "Google Analytics 4: The Complete Setup Guide for 2027 (Free Edition)"
+abstract: "Google Analytics 4 setup and checks. Free edition: 64 pages, 24 chapters."
+authors:
+  - family-names: Aksanov
+    given-names: Marat
+    orcid: "https://orcid.org/0009-0005-1869-2548"
+    website: "https://aksanov.digital"
+version: "1.0"
+date-released: 2026-12-29
+url: "https://aksanov.digital/en/books/ga4"
+repository-code: "https://github.com/aksanovdgtl-cmyk/ga4-book-en"
+keywords:
+  - Google Analytics 4
+  - GA4
+  - Google Tag Manager
+  - web analytics
+  - BigQuery
+  - consent mode
+preferred-citation:
+  type: book
+  title: "Google Analytics 4: The Complete Setup Guide for 2027 (Free Edition)"
+  authors:
+    - family-names: Aksanov
+      given-names: Marat
+      orcid: "https://orcid.org/0009-0005-1869-2548"
+  year: 2026
+  edition: "1.0"
+  languages:
+    - en
+  publisher:
+    name: "Marat Aksanov"
+  url: "https://aksanov.digital/en/books/ga4"
